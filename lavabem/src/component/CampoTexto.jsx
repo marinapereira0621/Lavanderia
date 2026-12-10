@@ -6,12 +6,9 @@ function CampoTexto({
     placeholder = '',
     obrigatorio = false
 }) {
-
     return (
         <div className="campo-texto">
-
             <label>{label}</label>
-
             <input
                 type={tipo}
                 value={value}
@@ -19,9 +16,7 @@ function CampoTexto({
                 placeholder={placeholder}
                 required={obrigatorio}
             />
-
         </div>
     )
 }
-
 export default CampoTexto

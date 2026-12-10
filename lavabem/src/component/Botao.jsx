@@ -5,7 +5,6 @@ function Botao({
     cor = 'azul',
     disabled = false
 }) {
-
     return (
         <button
             type={tipo}
@@ -17,5 +16,4 @@ function Botao({
         </button>
     )
 }
-
 export default Botao
