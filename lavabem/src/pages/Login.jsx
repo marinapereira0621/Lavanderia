@@ -5,6 +5,8 @@ import { Droplets, Sparkles, LockKeyhole } from 'lucide-react'
 import { supabase } from '../supabase'
 import CampoTexto from '../component/CampoTexto'
 import Botao from '../component/Botao'
+import './Login.css'
+import lavanderiaImagem from '../imagens/lavanderia.jpg'
 function Login() {
     const navegar = useNavigate()
     const [email, setEmail] = useState('')
@@ -32,7 +34,18 @@ function Login() {
     }
     return (
         <div className="tela-login">
-            <div className="login-lateral">
+            <div
+    className="login-lateral"
+    style={{
+        backgroundImage: `
+            linear-gradient(
+                rgba(13, 45, 65, 0.35),
+                rgba(13, 45, 65, 0.60)
+            ),
+            url(${lavanderiaImagem})
+        `
+    }}
+>
                 <div className="login-marca">
                     <Droplets size={38} />
                 </div>
