@@ -1,4 +1,3 @@
-
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { Droplets, Sparkles, LockKeyhole } from 'lucide-react'
@@ -107,4 +106,3 @@ function Login() {
     )
 }
 export default Login
-
